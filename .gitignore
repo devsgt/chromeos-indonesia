@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 *.env
 state.json
+.DS_Store
+*.tmp

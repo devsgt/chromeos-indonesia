@@ -4,19 +4,22 @@
 
 **Komunitas tidak resmi pengguna Chromebook & ChromeOS Flex Indonesia,
 plus jalur eksperimen custom ChromiumOS.**
-Panduan Bahasa Indonesia, sensus device, FAQ, dan tools komunitas —
+Panduan bahasa campuran Indonesia-Inggris, sensus device, FAQ, dan tools komunitas —
 dibangun dari pertanyaan nyata member, bukan terjemahan brosur.
 
 [![Telegram](https://img.shields.io/badge/Telegram-Grup%20Komunitas-26A5E4?logo=telegram&logoColor=white)](https://t.me/ChromeOS_Indonesia)
 [![ChromeOS](https://img.shields.io/badge/ChromeOS-Chromebook%20%26%20Flex-4285F4?logo=googlechrome&logoColor=white)](#)
 [![Bahasa](https://img.shields.io/badge/Bahasa-Indonesia-red)](#)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![test](https://github.com/devsgt/chromeos-indonesia/actions/workflows/test.yml/badge.svg)](https://github.com/devsgt/chromeos-indonesia/actions/workflows/test.yml)
 
 [Gabung Grup Telegram](https://t.me/ChromeOS_Indonesia) ·
 [Mulai dari Sini](docs/mulai-dari-sini.md) ·
 [ChromeOS Flex](docs/chromeos-flex.md) ·
 [FAQ](docs/faq.md) ·
-[Sensus Device](docs/sensus-device.md)
+[Sensus Device](docs/sensus-device.md) ·
+[Custom ChromiumOS](docs/custom-chromiumos.md) ·
+[Blood + AI Agent](docs/blood-ai-agent-crostini.md)
 
 </div>
 
@@ -82,6 +85,7 @@ Cara bertanya yang cepat dibantu: sebut **device**, **versi ChromeOS**
 - [ ] Daftar laptop Flex yang terbukti jalan dari pengalaman member
 - [ ] Catatan update ChromeOS Stable tiap rilis
 - [ ] Panduan offline: Docs, Sheets, dan file lokal tanpa internet
+- [x] Panduan Blood + AI agent di Crostini (teruji emulasi)
 - [ ] Laporan device Brunch pertama dari member
 - [ ] Overlay ChromiumOS eksperimen untuk hardware umum Indonesia
 

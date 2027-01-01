@@ -20,4 +20,4 @@ Atau langsung PR menambahkan baris kamu ke tabel di bawah.
 
 | Nama | Device | Jenis | Versi ChromeOS | Dipakai buat |
 |---|---|---|---|---|
-| _belum ada data — jadilah yang pertama_ | | | | |
+| _belum ada data_ | _jadilah yang pertama_ | | | |

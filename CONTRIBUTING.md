@@ -26,3 +26,12 @@ Terima kasih sudah mau membantu komunitas ChromeOS Indonesia.
 
 Tidak bisa coding? Tetap bisa kontribusi lewat issue: laporkan panduan yang
 salah, usulkan topik, atau ceritakan device kamu.
+
+## Tes sebelum PR
+
+```bash
+python3 tools/bot-admin/test_bot.py
+```
+
+CI menjalankan tes yang sama plus cek link markdown lokal di tiap push dan
+Pull Request.
