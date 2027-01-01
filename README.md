@@ -11,7 +11,6 @@ dibangun dari pertanyaan nyata member, bukan terjemahan brosur.
 [![ChromeOS](https://img.shields.io/badge/ChromeOS-Chromebook%20%26%20Flex-4285F4?logo=googlechrome&logoColor=white)](#)
 [![Bahasa](https://img.shields.io/badge/Bahasa-Indonesia-red)](#)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-[![test](https://github.com/devsgt/chromeos-indonesia/actions/workflows/test.yml/badge.svg)](https://github.com/devsgt/chromeos-indonesia/actions/workflows/test.yml)
 
 [Gabung Grup Telegram](https://t.me/ChromeOS_Indonesia) ·
 [Mulai dari Sini](docs/mulai-dari-sini.md) ·

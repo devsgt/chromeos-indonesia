@@ -33,5 +33,4 @@ salah, usulkan topik, atau ceritakan device kamu.
 python3 tools/bot-admin/test_bot.py
 ```
 
-CI menjalankan tes yang sama plus cek link markdown lokal di tiap push dan
-Pull Request.
+Pastikan juga link markdown lokal yang kamu tambah tidak rusak.
