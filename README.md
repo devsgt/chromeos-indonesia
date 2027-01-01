@@ -45,6 +45,7 @@ tempat jawaban yang sudah rapi disimpan supaya tidak tenggelam di chat.
 | Punya pertanyaan spesifik | [FAQ](docs/faq.md) |
 | Mau kenalan dengan komunitas | [Sensus Device](docs/sensus-device.md) |
 | Mau oprek custom ChromiumOS | [Custom ChromiumOS](docs/custom-chromiumos.md) |
+| Mau AI agent coding di Chromebook | [Blood + AI Agent di Crostini](docs/blood-ai-agent-crostini.md) |
 
 ## Isi repo
 
@@ -57,6 +58,7 @@ docs/
   sensus-device.md      Device apa saja yang dipakai member
   aturan-komunitas.md   Aturan grup dan cara bertanya yang cepat dibantu
   custom-chromiumos.md  Jalur eksperimen: Flex, Brunch, build ChromiumOS
+  blood-ai-agent-crostini.md  Blood + AI agent di Crostini (teruji emulasi)
 tools/
   bot-admin/            Bot admin grup Telegram (welcome, anti spam/jualan, FAQ)
 ```

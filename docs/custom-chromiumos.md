@@ -67,5 +67,5 @@ rilis — ini roadmap, bukan janji.
 1. Sebut levelnya (Flex / Brunch / build sendiri) di setiap laporan.
 2. Laporan device wajib: model, CPU, RAM, storage, WiFi, yang jalan dan
    yang tidak jalan.
-3. Jangan unggah image recovery ChromeOS atau komponen proprietary ke repo.
+3. Jangan upload image recovery ChromeOS atau komponen proprietary ke repo.
 4. Panduan custom wajib membawa peringatan penghapusan data di bagian atas.

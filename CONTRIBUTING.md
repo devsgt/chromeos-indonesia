@@ -17,7 +17,9 @@ Terima kasih sudah mau membantu komunitas ChromeOS Indonesia.
 ## Cara
 
 1. Fork repo ini, buat branch, ubah, lalu buka Pull Request.
-2. Bahasa Indonesia santai; istilah teknis Inggris tidak perlu diterjemahkan.
+2. Bahasa campuran Indonesia-Inggris santai. Istilah Inggris jangan dipaksa
+   diterjemahkan: screenshot tetap screenshot, upload tetap upload, factory
+   reset tetap factory reset.
 3. Klaim teknis sebut sumbernya atau device tempat kamu mengujinya.
 4. Aturan moderasi bot baru wajib datang dengan tes kasus yang harus dihapus
    dan kasus yang harus lolos (`tools/bot-admin/test_bot.py`).

@@ -28,7 +28,7 @@ keamanan — penting sekali dicek sebelum beli Chromebook bekas.
 
 ## Powerwash
 
-Powerwash adalah reset pabrik: semua akun dan data lokal terhapus.
+Powerwash adalah factory reset: semua akun dan data lokal terhapus.
 Settings > Advanced > Reset > Powerwash. Backup folder Downloads dulu.
 Wajib dilakukan penjual sebelum Chromebook bekas berpindah tangan.
 
